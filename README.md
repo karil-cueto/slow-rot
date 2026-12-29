@@ -1,16 +1,35 @@
-# Slow Rot website
+# Slow Rot: What Decays Beneath the Surface
 
-Open `index.html` in a browser to see the site. No installation is needed.
+**[View the online exhibition](https://karil-cueto.github.io/slow-rot/)**
 
-## Adding an artwork
+*Slow Rot* is a group online exhibition about the gap between how things appear and what is happening beneath them. Six artworks look at the structures people rely on, from public transport and infrastructure to religion, labor, and the economy, and at the slow, hidden deterioration inside them.
 
-1. Put the file in the `artworks` folder. Use JPG, PNG or WebP for photos (iPhone HEIC photos must be converted), MP4 for video, and MP3 for audio.
-2. Open `artworks.js` in any text editor and fill in that person's entry. The notes at the top explain each line.
-3. Delete the entry's `unfinished: true` line.
+## The artworks
 
-Photos about 2000 pixels wide are enough. For long videos, upload to YouTube as Unlisted and use the `youtube` line.
+| Artwork | Artist | Medium | Size |
+|---|---|---|---|
+| Patchwork Progress | Nicole Angeline Ang | Paper Mâché, Gouache, and Eggshells on Illustration Board | 250 mm x 380 mm |
+| Kanlungan | Princess Chezka Asaldo | Digital Collage | 230 mm x 172 mm |
+| It’s More Fun Beneath the Surface | Alex Clyde Badayos | Mixed Media on Illustration Board | 254 mm x 381 mm |
+| After Five: Pinoy Daily Life | Alexis Eve Brigino | Digital Collage | 457 mm x 610 mm |
+| Noche Buena 500 | Lance Andrei Campano | Gouache on Paper | 229 mm x 305 mm |
+| Load-Bearing | Karil Andrei Cueto | Digital Drawing | 210 mm x 297 mm |
 
-## Before submitting
+Works are arranged alphabetically by the artist's surname. Each one appears in the exhibition with its full description.
 
-- Check that `SHOW_UNFINISHED` is `false` in `artworks.js`.
-- Open the public link on a phone and in a private browser window, and play every video and audio file.
+## The exhibition design
+
+The page carries the theme along with the artworks. It opens on a clean painted surface that peels as you scroll, revealing mold underneath. The background then ages from white to brown, and more mold spots spread between the works as you move down the page.
+
+## Viewing
+
+The exhibition opens in any modern browser, on a computer or a phone, with no sign-in or installation. Select an artwork to enlarge it. Images have written descriptions for screen readers, and the scrolling effects are turned off for visitors whose devices are set to reduce motion.
+
+## About this submission
+
+- **Requirement:** Group Online Exhibition (Major Requirement 2)
+- **Course:** Arts 1, Section THZ-3
+- **Professor:** Nicole Noelle Tosoc
+- **University:** University of the Philippines Diliman
+
+The artworks belong to their respective artists.
