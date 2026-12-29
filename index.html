@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slow Rot exhibition</title>
+<meta name="claude:search" content="A one-page online art exhibition called Slow Rot: What Decays Beneath the Surface. Visitors scroll past a clean painted surface that peels to show mold beneath, read the exhibition statement, then view each artwork with its title, creator and description. Some works have a slider that moves through stages of decay. Also known as a virtual gallery or online exhibit.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Slow Rot: What Decays Beneath the Surface. A group online exhibition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#works">Skip to the artworks</a>
+
+<header class="hero" id="top">
+  <div class="wall">
+    <canvas id="wall" aria-hidden="true"></canvas>
+    <nav aria-label="Main">
+      <a href="#statement">Statement</a>
+      <a href="#works">Artworks</a>
+      <a href="#credits">Credits</a>
+    </nav>
+    <div class="title">
+      <h1>Slow Rot</h1>
+      <p>What Decays Beneath the Surface</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="statement" aria-labelledby="statement-h">
+    <h2 id="statement-h">Some things look whole while they quietly break down from within.</h2>
+    <div class="cols">
+      <p>Slow Rot looks at the structures we rely on, from institutions and public systems to everyday social arrangements, and at the slow, hidden deterioration inside them.</p>
+      <p>Each artwork uses materials or processes that mold, corrode, spoil, or degrade, so the work itself changes over time and mirrors the kind of decay it represents. The exhibition invites you to notice what you have been trained to overlook.</p>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-h">
+    <h2 id="works-h">Artworks</h2>
+    <div id="list"></div>
+    <noscript><p>Please turn on JavaScript to see the artworks.</p></noscript>
+  </section>
+</main>
+
+<footer id="credits">
+  <h2>Credits</h2>
+  <ul id="people"></ul>
+  <p>Group Online Exhibition for Arts 1, Section THZ-3<br>
+  Professor Nicole Noelle Tosoc<br>
+  University of the Philippines Diliman</p>
+  <a class="up" href="#top">Back to the start</a>
+</footer>
+
+<dialog id="zoom" aria-label="Enlarged artwork">
+  <button type="button" id="close">Close</button>
+  <img id="zoomed" alt="">
+</dialog>
+
+<script src="artworks.js"></script>
+<script src="wall.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
