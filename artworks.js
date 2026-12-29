@@ -24,8 +24,8 @@
      transcript   "Words spoken or sung in the video or audio."
 */
 
-// Change to false before submitting, so unfinished entries are hidden.
-const SHOW_UNFINISHED = true;
+// When false, entries marked "unfinished: true" are hidden.
+const SHOW_UNFINISHED = false;
 
 const ARTWORKS = [
   {
@@ -41,18 +41,22 @@ const ARTWORKS = [
     }]
   },
   {
-    unfinished: true, // delete this line once the entry is complete
     creator: "Princess Chezka Asaldo",
-    title: "Title to come",
-    subject: "Religious institutions (unconfirmed)",
-    description: "Description to come.",
-    stages: [{ label: "Artwork" }]
+    title: "Kanlungan",
+    size: "230 mm x 172 mm",
+    medium: "Digital Collage",
+    description: "Inspired by the recent restoration of the Minor Basilica of San Sebastian, Kanlungan examines the irony of using religion as a sanctuary for ill intentions. During the impeachment proceedings of former Vice President Sara Duterte, several senators quoted sacred scripture to justify voting for her acquittal or abstaining from the verdict. This stands in stark contrast to Catholic teaching, which forbids invoking the Word of God to justify harm or evade truth. It leaves us with an urgent moral question: why is repentance demanded of ordinary citizens, yet excused when power and privilege are on the line?\n\nThe work is edited and color-graded to bear a similar appearance to that of an old photograph, with a soft, warm flare scattered across the image. In it, the incomplete silhouette of the Minor Basilica of San Sebastian stands, with cutouts of its solid, steel exterior layered all over. Overall, the artwork uses the physical icon for religious devotion and compares its weathering to the hypocrisy of weaponizing one’s faith for harmful intentions.",
+    stages: [{
+      src: "artworks/asaldo-kanlungan.jpg",
+      label: "Artwork",
+      alt: "Digital collage of the twin-spired San Sebastian Basilica covered in scaffolding. Clean cutouts of its finished towers, windows, and a statue niche are layered over the unfinished building. A fine dot pattern and warm yellow and red flares cover the image like an old photograph."
+    }]
   },
   {
     creator: "Alex Clyde Badayos",
     title: "It’s More Fun Beneath the Surface",
     size: "254 mm x 381 mm",
-    medium: "Mixed Media",
+    medium: "Mixed Media on Illustration Board",
     description: "The famous tagline, “It’s More Fun in the Philippines!” welcomes every individual who sets foot in the country. Deep blue waters, a near-perfect cone-shaped volcano, and islands within lakes are just a few of the Philippines’ notable attractions. However, many would argue that the country’s greatest treasure is its people, often recognized for their signature “Filipino smile.” More than just a facial expression, it reflects a deep-rooted cultural expectation of unwavering resilience despite the continuous challenges faced by the population.\n\nThis artwork features two layers: the first is a simple collage of tourist attractions and taglines assembled on bond paper, while the second depicts the issues Filipinos face, including poor public transportation, flooding, and corruption. These are revealed through holes in the first layer and supported by an illustration board. Exposing these realities challenges portrayed idealities and serves as a reminder that despite the beauty of the Philippines, there is much beneath the surface to endure and hope to change.",
     stages: [{
       src: "artworks/badayos-more-fun-1.jpg",
@@ -66,11 +70,11 @@ const ARTWORKS = [
     ]
   },
   {
-    unfinished: true, // delete this line once the entry is complete
     creator: "Alexis Eve Brigino",
-    title: "Title to come",
-    subject: "Labor culture (unconfirmed)",
-    description: "Description to come.",
+    title: "After Five: Pinoy Daily Life",
+    size: "457 mm x 610 mm",
+    medium: "Digital Collage",
+    description: "A typical structured workday of a Filipino starts with clocking in at 6:00 am, spending the rest of the day grinding to make money, and clocking out at 5:00 pm on a good day. This familiar rhythm and pattern projects a sense of order and productivity that is consistent and dependable for income. In the Philippines, this daily routine is normalized for a Filipino who is resilient and hardworking, which motivates people to keep going while being quiet about the sacrifices and burdens. Behind the neat look of a daily schedule and to-do list externally, lies the sad reality of never-ending exhaustion from responsibilities needed for survival during the unpaid hours.\n\nThe digital collage contrasts two visual sides of life of a Pinoy: an orderly to-do list schedule alongside crumpled paper and tears revealing a documentary of daily struggles. Going more in depth, the photographs of children sleeping on cardboard on concrete steps and citizens squeezing in line for a ride in a jeepney show the underlying strain of public transport, labor, and overall poverty in the country. By placing these weathered textures and vulnerable realities directly beside the language of routine productivity — ending with “17:01 - UNPAID HOURS” — the artwork challenges idealized narratives of daily hustle and invites viewers to notice the slow toll endured beneath the surface.",
     stages: [{
       src: "artworks/brigino-labor-culture.jpg",
       label: "Artwork",

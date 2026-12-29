@@ -12,5 +12,5 @@ Photos about 2000 pixels wide are enough. For long videos, upload to YouTube as 
 
 ## Before submitting
 
-- Change `SHOW_UNFINISHED` to `false` in `artworks.js`.
+- Check that `SHOW_UNFINISHED` is `false` in `artworks.js`.
 - Open the public link on a phone and in a private browser window, and play every video and audio file.
